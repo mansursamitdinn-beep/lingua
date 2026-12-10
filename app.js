@@ -13,7 +13,7 @@ function setTheme(){document.documentElement.dataset.theme=theme;document.docume
 function toast(s){const el=$("#toast");el.textContent=s;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove("show"),3200);}
 function modal(html){const d=$("#modal");d.innerHTML=html;if(!d.open)d.showModal();}
 function closeModal(){const d=$("#modal");if(d.open)d.close();}
-function logo(){return '<div class="logo"><img src="assets/logo.svg" alt=""><div>LINGUA X<small>LEARN WITHOUT LIMITS</small></div></div>';}
+function logo(){return '<div class="logo"><img src="logo.svg" alt=""><div>LINGUA X<small>LEARN WITHOUT LIMITS</small></div></div>';}
 function btn(label,action,cls="",extra="",disabled=false){return '<button type="button" class="btn '+cls+'" data-action="'+action+'" '+extra+(disabled?' disabled':'')+'>'+label+'</button>';}
 function langSelect(){return '<select class="dropdown" aria-label="'+esc(t("interface"))+'" data-change="ui"><option value="kk" '+(uiLang==="kk"?"selected":"")+'>KZ</option><option value="ru" '+(uiLang==="ru"?"selected":"")+'>RU</option><option value="en" '+(uiLang==="en"?"selected":"")+'>EN</option></select>';}
 function themeButton(){return '<button type="button" class="icon-btn" data-action="theme" title="'+esc(t("theme"))+'" aria-label="'+esc(t("theme"))+'">'+(theme==="dark"?"☀":"☾")+'</button>';}
