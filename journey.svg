@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="290" viewBox="0 0 420 290">
+<g fill="none" stroke="#dcefd1" opacity=".25"><circle cx="235" cy="150" r="116"/><ellipse cx="235" cy="150" rx="56" ry="116"/><ellipse cx="235" cy="150" rx="116" ry="48"/><path d="M119 150h232M235 34v232"/></g>
+<path d="M37 237c95-116 189-163 349-186" fill="none" stroke="#e4c278" stroke-width="2" stroke-dasharray="5 9" opacity=".8"/>
+<g transform="translate(45 41) rotate(-9 60 38)"><rect width="117" height="76" rx="16" fill="#f0f7e5"/><text x="58" y="44" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#24503d">Hello!</text><path d="M25 75l-6 17 24-17" fill="#f0f7e5"/></g>
+<g transform="translate(228 42) rotate(8 68 38)"><rect width="142" height="79" rx="16" fill="#e7c478"/><text x="71" y="45" text-anchor="middle" font-family="Georgia,serif" font-size="25" fill="#33452b">Merhaba</text><path d="M110 78l13 16-31-16" fill="#e7c478"/></g>
+<g transform="translate(119 158) rotate(-6 52 30)"><rect width="120" height="76" rx="16" fill="#92c7ae"/><text x="60" y="46" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" fill="#133d30">你好</text><path d="M38 75l-11 19 28-19" fill="#92c7ae"/></g>
+<g transform="translate(260 160) rotate(10 65 34)"><rect width="121" height="68" rx="14" fill="#fff5de"/><text x="61" y="41" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#6b5330">Сәлем</text></g>
+<g fill="#e6c76c"><path d="M191 31l3 9 10 1-8 6 3 10-8-6-8 6 3-10-8-6 10-1z"/><path d="M67 175l3 9 10 1-8 6 3 10-8-6-8 6 3-10-8-6 10-1z"/><circle cx="381" cy="138" r="4"/></g></svg>
